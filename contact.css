@@ -1,0 +1,62 @@
+.container {
+            display: flex;
+            padding: 20px;
+            width: 800px;
+            align-items: flex-start;
+        }
+        .image-box {
+            border: 1px solid black;
+            width: 350px;
+            height: 300px;
+            object-fit: cover;
+            flex-shrink: 0;
+        }
+        .form-section {
+            padding-left: 40px;
+            padding-top: 0;
+            width: 100%;
+        }
+
+        h2 {
+            margin-top: 0;
+            margin-bottom: 20px;
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+        }
+
+        label {
+            margin-bottom: 5px;
+            font-size: 18px;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        textarea {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 15px;
+            border: 2px solid black;
+            box-sizing: border-box;
+            font-family: inherit;
+            font-size: 16px;
+        }
+
+        textarea {
+            height: 80px;
+            resize: vertical;
+        }
+
+        button {
+            align-self: flex-start;
+            padding: 8px 20px;
+            background-color: white;
+            border: 1px solid black;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #eee;
+        }
